@@ -49,6 +49,18 @@ https://github.com/rudrakotasuchi-maker/EMI-Calculator
 ### Live Project
 https://emi-calculator-two-gilt.vercel.app/
 
+# 💰 EMI Calculator
+
+A simple and responsive EMI Calculator built using HTML, CSS, and JavaScript.
+
+## 📸 Project Screenshot
+
+![EMI Calculator](EMI-calculatorimage.jpeg)
+
+## 🚀 Live Demo
+
+https://emi-calculator-two-gilt.vercel.app/
+
 ## 👩‍💻 Author
 
 **Rudrakota Suchirmai**
