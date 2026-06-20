@@ -55,7 +55,7 @@ A simple and responsive EMI Calculator built using HTML, CSS, and JavaScript.
 
 ## 📸 Project Screenshot
 
-![EMI Calculator](EMI-calculatorimage.jpeg)
+![EMI Calculator](EMI-calculator.image.jpeg)
 
 ## 🚀 Live Demo
 
